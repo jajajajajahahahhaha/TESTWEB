@@ -2,7 +2,7 @@
     "pvp_HS": {
         "uuid": "5d530d96-305f-462d-8d15-252382b3d816",
         "total_limit_bytes": 107374182400,
-        "used_bytes": 96176592912,
+        "used_bytes": 100,
         "clean_ip": "172.64.149.23",
         "status": "ONLINE",
         "last_active_time": 1798224940.33506,
