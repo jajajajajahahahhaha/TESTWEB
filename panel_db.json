@@ -4,7 +4,7 @@
         "total_limit_bytes": 107374182400,
         "used_bytes": 11605798647,
         "clean_ip": "172.64.149.23",
-        "status": "ONLINE",
+        "status": "OFFLINE",
         "last_active_time": 1798479429.2643955,
         "down_speed": 0,
         "up_speed": 0,
